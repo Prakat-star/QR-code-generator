@@ -1,2 +1,5 @@
 # QR-code-generator
-simple code to generate qr code for any given URL
+Generates a QR code from a user-provided URL and saves it as qrcode.png.
+
+## Usage:
+Run the script, enter a URL when prompted, and the QR code will be created.
